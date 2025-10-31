@@ -1,0 +1,17 @@
+{
+  "title": "Devenez développeur React",
+  "subtitle": "Trouvez le poste en développement React qui correspond à vos compétences et à vos besoins",
+  "contact": "Contact",
+  "homeCards": {
+    "card1": {
+      "title": "Pour les développeurs",
+      "description": "Consultez nos offres d'emploi React et lancez votre carrière dès aujourd'hui !",
+      "btn": "Parcourir les emplois"
+    },
+    "card2": {
+      "title": "Pour les employeurs",
+      "description": "Publiez votre offre d'emploi pour trouver le développeur idéal pour ce poste.",
+      "btn": "Ajouter un travail"
+    }
+  }
+}
