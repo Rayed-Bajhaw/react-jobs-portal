@@ -12,5 +12,10 @@
       "description": "List your job to find the perfect developer for the role",
       "btn": "Add Job"
     }
-  }
+  },
+  "jobs": {
+    "recent": "Recent Jobs",
+    "browse": "Browse Jobs"
+  },
+  "viewAll": "View All Jobs"
 }

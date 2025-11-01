@@ -1,9 +1,11 @@
 import { useState } from "react";
 import { FaMapMarker } from "react-icons/fa";
 import { Link } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 const JobListing = ({ job }) => {
+  const { i18n } = useTranslation();
   const [showFullDescription, setShowFullDescription] = useState(false);
-  let description = job.description;
+  let description = job.description[i18n.language];
   if (!showFullDescription) {
     description = description.slice(0, 90) + "...";
   }
@@ -11,8 +13,8 @@ const JobListing = ({ job }) => {
     <div className="bg-white rounded-xl shadow-md relative">
       <div className="p-4">
         <div className="mb-6">
-          <div className="text-gray-600 my-2"> {job.title} </div>
-          <h3 className="text-xl font-bold">{job.title}</h3>
+          <div className="text-gray-600 my-2"> {job.title[i18n.language]} </div>
+          <h3 className="text-xl font-bold">{job.title[i18n.language]}</h3>
         </div>
 
         <div className="mb-5">{description}</div>
@@ -30,7 +32,7 @@ const JobListing = ({ job }) => {
         <div className="flex flex-col lg:flex-row justify-between mb-4">
           <div className="text-orange-700 mb-3">
             <FaMapMarker className="inline text-lg mb-1" />
-            {job.location}
+            {job.location[i18n.language]}
           </div>
           <Link
             to={`/jobs/${job.id}`}
