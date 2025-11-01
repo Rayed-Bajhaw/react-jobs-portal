@@ -13,5 +13,10 @@
       "description": "Publiez votre offre d'emploi pour trouver le développeur idéal pour ce poste.",
       "btn": "Ajouter un travail"
     }
-  }
+  },
+  "jobs": {
+    "recent": "Offres récentes",
+    "browse": "Parcourir les offres"
+  },
+  "viewAll": "Voir tous les emplois"
 }
